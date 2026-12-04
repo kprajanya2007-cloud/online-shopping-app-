@@ -32,7 +32,7 @@ Modern online shoppers often face cluttered interfaces, slow page reloads, and d
 
 ---live
 
-
+https://online-shopping-app-ruddy.vercel.app
 ## How to Run Locally
 
 1. **Clone or download the repository:**
